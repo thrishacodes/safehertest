@@ -41,8 +41,8 @@ In India, safety is a major concern for women in both urban and rural regions. O
 | Member      | Role                                  |
 |-------------|----------------------------------------|
 | Muskan      | AI/ML Developer – Voice command system |
-| Member 2    | App Developer – UI and app functionality |
-| Member 3    | Backend Integrator – Firebase, alerts, location tracking |
+| Bumika      | App Developer – UI and app functionality |
+| Rubi        | Backend Integrator – Firebase, alerts, location tracking |
 
 ---
 
@@ -74,15 +74,4 @@ In India, safety is a major concern for women in both urban and rural regions. O
 - Deploy a working MVP (minimum viable product) by submission
 - Contribute to the theme of **Women Safety & Public Welfare**
 
----
-
-## 🤝 Want to Collaborate?
-
-If you're interested in helping us improve or contribute to this initiative, stay tuned! We’ll open it for collaboration once we publish the first version.
-
----
-
-## 📜 License
-
-This project will be released under the [MIT License](LICENSE) once developed.
 
